@@ -1,21 +1,35 @@
 # Mantenimiento Pro — descargas
 
-Este repositorio **solo** aloja el ejecutable de Mantenimiento Pro
-(`MantenimientoPro.exe`) para su descarga. El código fuente está en un
-repositorio privado.
+**Programa privado: al abrirlo pide una clave de licencia y sin ella no funciona.**
+La clave te la da quien te entregó el programa.
 
-Descarga la última versión desde la pestaña **Releases**:
+Descarga la última versión de `MantenimientoPro.exe` aquí:
 https://github.com/exobonnie/Mantenimiento-Pro-releases/releases/latest
 
 ## Cómo se usa
 
-El exe es la nueva ventana del programa; por ahora trabaja junto al
-Mantenimiento Pro clásico:
+1. Descarga `MantenimientoPro.exe`. No hace falta nada más: el programa va
+   completo dentro.
+2. Ábrelo con doble clic y acepta el permiso de administrador.
+3. Escribe tu clave de licencia y pulsa **Entrar**.
 
-1. Copia `MantenimientoPro.exe` dentro de la carpeta de Mantenimiento Pro
-   (la misma donde está `Iniciar.bat` y `Motor.ps1`).
-2. Ábrelo con doble clic. Pide permisos de administrador y, en la versión
-   de entrega, la clave de licencia.
+Funciona en Windows 10 y 11 de 64 bits.
 
-Sin la carpeta del programa no arranca: el exe no incluye licencias ni el
-paquete del programa.
+## Licencias
+
+- Cada licencia tiene fecha de caducidad. Si la tuya caducó, el programa te
+  lo dice al entrar.
+- Cuando te la renuevan, la misma clave vuelve a funcionar en unos minutos,
+  sin descargar otra versión.
+- Una licencia nueva o recién renovada necesita internet la primera vez.
+
+## Actualizar
+
+Pulsa **Buscar actualizaciones** en el programa, o descarga de nuevo
+`MantenimientoPro.exe` desde aquí.
+
+## Qué hay en este repositorio
+
+Solo el programa para descargar y `licencias.dat`, la lista con la que
+comprueba las claves (no contiene ninguna clave). El código fuente está en un
+repositorio privado.
